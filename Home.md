@@ -3,7 +3,7 @@ This module contains mostly TCL scripts used to write tools for ASIC physical de
 
 ## Module Setup
 
-To use the TCL packages provided by this module, you just need to make the tcl/pkgIndex.tcl available.
+To use the TCL packages provided by this module, you just need to make the  _tcl/pkgIndex.tcl_ file available.
 
 ### Using the [ODFI Package Manager](https://github.com/richnou/odfi-manager)
 
