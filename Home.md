@@ -41,7 +41,7 @@ The Flow API is used to create wrapped TCL functions with support for global var
 
 To use the Flow API, just load the package from your TCL interpreter, make sure the module has been made available before:
 
-  package require odfi::implementation::flow 
+    package require odfi::implementation::flow 
 
 
 ## Cadence Vendor Additions
