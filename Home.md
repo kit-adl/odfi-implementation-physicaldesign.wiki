@@ -15,7 +15,7 @@ Then, install the module, it is part of the default ODFI configuration
 
 Make sure you have isntalled the [dev-tcl](https://github.com/unihd-cag/odfi-dev-tcl), it is used by all the functionalities:
 
-    odfi --install local.implementation-physicaldesign
+    odfi --install local.dev-tcl
 
 ### Manually 
 
