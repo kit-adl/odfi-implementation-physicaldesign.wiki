@@ -30,4 +30,15 @@ To use the Flow API, just load the package from your TCL interpreter, make sure 
 ## Cadence Vendor Additions
 
 Most of the libraries need Itcl which is not in the default Tcl Interpreter provided in Cadence Tools. 
-The ITCL module library is however provided by this module
+
+The ITCL module library is however provided by this module, and a proper package requirement script is set if you are using the module from the following tools:
+
+- RTL Compiler (rc)
+- Encounter (encounter)
+
+## Generic Vendor Additions
+
+If you are running inside a custom interpreter provided by another vendor, you load the provided ITCL module by using a special wrapper package:
+
+     package require vendor::Itcl 3.4
+
