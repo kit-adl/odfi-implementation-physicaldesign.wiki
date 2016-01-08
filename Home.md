@@ -13,6 +13,11 @@ To use the TCL packages provided by this module, you just need to make the tcl/p
 
 The Flow API is used to create wrapped TCL functions with support for global variable resolutions, and extra utilities to easily reload the code when experimenting in tools.
 
+To use the Flow API, just load the package from your TCL interpreter, make sure the module has been made available before:
+
+  package require odfi::implementation::flow 
+
+
 ## Cadence Vendor Additions
 
 Most of the libraries need Itcl which is not in the default Tcl Interpreter provided in Cadence Tools. 
