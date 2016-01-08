@@ -3,9 +3,18 @@ This module contains mostly TCL scripts used to write tools for ASIC physical de
 
 ## Module Setup
 
-To use the TCL packages provided by this module, you just need to make the tcl/pkgIndex.tcl available, either bei:
+To use the TCL packages provided by this module, you just need to make the tcl/pkgIndex.tcl available.
 
-- Using the ODFI package manager [ODFI Package Manager](https://github.com/richnou/odfi-manager)
+### Using the [ODFI Package Manager](https://github.com/richnou/odfi-manager)
+
+First, clone/setup the odfi manager using  [this manual](https://github.com/richnou/odfi-manager/wiki)
+
+Then, install the module, it is part of the default ODFI configuration
+
+    odfi --install local.implementation-physicaldesign
+
+### Manually 
+
 - Source the tcl/pkgIndex.tcl in your TCL application
 - Add the path to the tcl/ folder to the TCLLIBPATH environment variable
 
